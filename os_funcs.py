@@ -73,5 +73,5 @@ OS_HELP = [
 ]
 
 IMPORT_NAME = "os"
-IMPORT_CHECK = "(os\.|shutil\.)"
+IMPORT_CHECK = r"(os\.|shutil\.)"
 IMPORT_STATEMENT = "import os, shutil"
