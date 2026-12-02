@@ -42,6 +42,15 @@
 | `فاصل_مسار` | `os.sep` | خاصية |
 | `فاصل_سطر` | `os.linesep` | خاصية |
 | `مسار_بحث` | `sys.path` | خاصية |
+| `اسم_مجلد` | `os.path.dirname` | دالة |
+| `اسم_ملف` | `os.path.basename` | دالة |
+| `امتداد` | `os.path.splitext` | دالة |
+| `فصل_مسار` | `os.path.split` | دالة |
+| `مسار_مطلق` | `os.path.abspath` | دالة |
+| `نسخ_ملف` | `shutil.copy` | دالة |
+| `نقل_ملف` | `shutil.move` | دالة |
+| `هو_رابط_مطلق` | `os.path.isabs` | دالة |
+| `وقت_تعديل` | `os.path.getmtime` | دالة |
 
 ## الملفات
 
