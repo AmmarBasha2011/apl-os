@@ -26,6 +26,15 @@ OS_FUNCS = {
     "متغير_بيئة": "os.environ.get",
     "معرف_عملية": "os.getpid",
     "مجلد_منزل": "os.path.expanduser",
+    "اسم_مجلد": "os.path.dirname",
+    "اسم_ملف": "os.path.basename",
+    "امتداد": "os.path.splitext",
+    "فصل_مسار": "os.path.split",
+    "مسار_مطلق": "os.path.abspath",
+    "نسخ_ملف": "shutil.copy",
+    "نقل_ملف": "shutil.move",
+    "هو_رابط_مطلق": "os.path.isabs",
+    "وقت_تعديل": "os.path.getmtime",
 }
 
 # Properties - no parentheses
